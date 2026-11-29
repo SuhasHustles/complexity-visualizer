@@ -4,9 +4,7 @@ Compare Big-O growth rates and theoretical operation counts in real time.
 
 > **ADA Project** — built for the *Analysis and Design of Algorithms (ADA)* course.
 
-<!-- Add a screenshot: save it as docs/screenshot.png, then remove this comment markers and use the line below
-![App screenshot](docs/screenshot.png)
--->
+![Interactive Asymptotic Complexity Visualizer](docs/01-search-problem-linear-vs-binary.png)
 
 ## About
 
@@ -19,8 +17,22 @@ This web app helps you *see* how different time complexities behave as the input
 - **Complexity curves:** switch on or off any of `O(1)`, `O(log n)`, `O(n)`, `O(n log n)` and `O(n^2)`.
 - **Growth Rate Comparison chart:** an interactive line chart with a marker at the current N.
 - **Theoretical Operations Counter:** shows the operation count for each enabled complexity at the chosen N, and how big the gap is between the fastest and slowest.
-- **Preset scenarios:** ready-made comparisons such as *Search Problem (Linear vs Binary)*.
+- **Preset scenarios:** ready-made comparisons for three classic problems:
+  - Search Problem (Linear vs Binary)
+  - Sorting Problem (Merge Sort vs Bubble Sort)
+  - Matrix Traversal (Single Pass vs Nested Pass)
 - **Scenario Code Comparison:** shows the code for each approach side by side (for example `linear_search` vs `binary_search`).
+
+## Screenshots
+
+### Search Problem (Linear vs Binary)
+![Search Problem](docs/01-search-problem-linear-vs-binary.png)
+
+### Sorting Problem (Merge Sort vs Bubble Sort)
+![Sorting Problem](docs/02-sorting-problem-merge-sort-vs-bubble-sort.png)
+
+### Matrix Traversal (Single Pass vs Nested Pass)
+![Matrix Traversal](docs/03-matrix-traversal-single-pass-vs-nested-pass.png)
 
 ## Tech stack
 
